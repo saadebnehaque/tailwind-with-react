@@ -1,4 +1,7 @@
+import { Menu, X } from 'lucide-react';
 import Link from "./Link";
+import { useState } from 'react';
+
 
 const navItems = [
     {
@@ -27,12 +30,21 @@ const navItems = [
         path: "/contact"
     }
 ];
-const NavBar = () => {
+const NavBar = ({ handleTheme, theme }) => {
+    const [open, setOpen] = useState(false);
+    const menus = navItems.map(route => <Link key={route.id} route={route} ></Link>)
     return (
-        <nav>
-            <ul className=" flex justify-evenly">
+        <nav className="navbar bg-base-100 shadow-sm flex justify-between items-center ">
+            <span className='flex items-center'>
+                <span className='md:hidden' onClick={() => setOpen(!open)}>
+                    {open ? <X></X> : <Menu></Menu>}
+                </span>
+                <a className="btn btn-ghost text-xl">React</a>
+                <ul className={`${!open ? 'hidden' : 'block'}`}>{menus}</ul>
+            </span>
+            <ul className="hidden md:flex justify-center space-x-5 ">
                 {
-                    navItems.map(route => <Link key={route.id} route={route}></Link>)
+                    menus
                 }
             </ul>
             {/* <ul className="flex justify-evenly">
@@ -46,7 +58,7 @@ const NavBar = () => {
                 <li><a href="about">About</a></li>
                 <li><a href="blog">Blog</a></li>
             </ul> */}
-
+            <button className="btn btn-accent" onClick={handleTheme}>{theme.toUpperCase()}</button>
         </nav>
     );
 };
