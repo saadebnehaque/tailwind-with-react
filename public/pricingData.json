@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Basic",
+    "price": 29,
+    "description": "Perfect for beginners",
+    "features": [
+      "Gym Access",
+      "Cardio Zone",
+      "Locker Facility",
+      "Free Wi-Fi",
+      "Water Station"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Pro",
+    "price": 49,
+    "description": "For fitness enthusiasts",
+    "features": [
+      "Everything in Basic",
+      "Group Classes",
+      "1 Personal Training Session",
+      "Towel Service",
+      "Fitness Assessment"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Elite",
+    "price": 79,
+    "description": "The complete fitness package",
+    "features": [
+      "Everything in Pro",
+      "Unlimited Classes",
+      "Sauna & Spa",
+      "Custom Diet Plan",
+      "24/7 Priority Access",
+      "Guest Pass (1/month)"
+    ]
+  }
+]
